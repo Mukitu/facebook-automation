@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: fb-ai-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2
+    envVars:
+      - key: PORT
+        value: 10000
+      # বাকি সব env vars Render dashboard-এ add করো
