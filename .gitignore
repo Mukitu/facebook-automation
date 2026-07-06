@@ -1,8 +1,9 @@
 .env
-google_creds.json
+.env.local
+.env.production
 venv/
 __pycache__/
-*.pyc
-.DS_Store
-*.egg-info/
-dist/
+node_modules/
+.next/
+google_creds.json
+*.log

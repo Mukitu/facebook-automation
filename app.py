@@ -97,6 +97,7 @@ def handle_message(sender_id: str, user_message: str):
 # ── Health check (for Render/Railway) ─────────────────────────────────────────
 @app.route("/", methods=["GET"])
 def health():
+    
     return jsonify({"status": "running", "bot": "FB AI Bot by MukitX"})
 
 
